@@ -41,7 +41,7 @@ function getServiceForDate(calendar, isoDate) {
   }
   const service = calendar.days[isoDate];
   if (!service) {
-    return null; // no service (closed or special event you haven't mapped)
+    return null; // no service (closed or unmapped special)
   }
   return service.toLowerCase();
 }
