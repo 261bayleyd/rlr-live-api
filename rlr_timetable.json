@@ -1,0 +1,125 @@
+{
+  "generated_from": "https://www.ruisliplidorailway.org/timetable",
+  "last_updated": "2025-11-29",
+  "stations": [
+    {
+      "id": "WOODY_BAY",
+      "name": "Woody Bay",
+      "description": "Main station by the beach"
+    },
+    {
+      "id": "HASTE_HILL",
+      "name": "Haste Hill",
+      "description": "Intermediate halt",
+      "platform": "1"
+    },
+    {
+      "id": "WILLOW_LAWN",
+      "name": "Willow Lawn",
+      "description": "Station by the car park"
+    }
+  ],
+  "services": {
+    "yellow": {
+      "name": "Yellow Service",
+      "departures": {
+        "WOODY_BAY": [
+          "12:20",
+          "13:00",
+          "13:40",
+          "14:20",
+          "15:00",
+          "15:40",
+          "16:20",
+          "17:00"
+        ],
+        "HASTE_HILL": [],
+        "WILLOW_LAWN": [
+          "12:40",
+          "13:20",
+          "14:00",
+          "14:40",
+          "15:20",
+          "16:00",
+          "16:40",
+          "17:20"
+        ]
+      }
+    },
+    "blue": {
+      "name": "Blue Service",
+      "departures": {
+        "WOODY_BAY": [
+          "12:00",
+          "12:40",
+          "13:20",
+          "14:00",
+          "14:45",
+          "15:30",
+          "16:15",
+          "17:00"
+        ],
+        "HASTE_HILL": [],
+        "WILLOW_LAWN": [
+          "12:20",
+          "13:00",
+          "13:40",
+          "14:20",
+          "15:05",
+          "15:50",
+          "16:35",
+          "17:20"
+        ]
+      }
+    },
+    "red": {
+      "name": "Red Service",
+      "departures": {
+        "WOODY_BAY": [
+          "12:20",
+          "13:00",
+          "13:40",
+          "14:20",
+          "15:00",
+          "15:40",
+          "16:20"
+        ],
+        "HASTE_HILL": [],
+        "WILLOW_LAWN": [
+          "12:40",
+          "13:20",
+          "14:00",
+          "14:40",
+          "15:20",
+          "16:00",
+          "16:40"
+        ]
+      }
+    },
+    "green": {
+      "name": "Green Service",
+      "note": "Currently same pattern as Red Service",
+      "departures": {
+        "WOODY_BAY": [
+          "12:20",
+          "13:00",
+          "13:40",
+          "14:20",
+          "15:00",
+          "15:40",
+          "16:20"
+        ],
+        "HASTE_HILL": [],
+        "WILLOW_LAWN": [
+          "12:40",
+          "13:20",
+          "14:00",
+          "14:40",
+          "15:20",
+          "16:00",
+          "16:40"
+        ]
+      }
+    }
+  }
+}
